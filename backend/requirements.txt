@@ -1,0 +1,10 @@
+black==25.1.0
+Django==5.2.6
+django-cors-headers==4.8.0
+django-extensions==4.1
+djangorestframework==3.16.1
+psycopg2-binary==2.9.10
+gunicorn==23.0.0
+kombu==5.5.4
+redis==6.4.0
+celery==5.5.3

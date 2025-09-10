@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+*.log
+*.pot
+*.pyc
+
+# Django
+*.sqlite3
+media/
+staticfiles/
+.env
+*.pyc
+db.sqlite3
+*.log
+*.pot
+
+# VS Code
+.vscode/
+
+# Node / React
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+build/
+coverage/
+
+# Docker
+*.env
+docker-compose.override.yml
+*.pid
+*.swp
+**/__pycache__/
+
+# MacOS
+.DS_Store
+
+# Misc
+*.bak
+*.tmp
